@@ -1,5 +1,5 @@
-﻿
-using System.ComponentModel.DataAnnotations;
+﻿using System.ComponentModel.DataAnnotations;
+using System.Text.Json.Serialization;
 
 namespace ECommerceAPI.DTOs.Category
 {
@@ -15,6 +15,7 @@ namespace ECommerceAPI.DTOs.Category
         [StringLength(1000)]
         public string ImageUrl { get; set; } = string.Empty;
 
+        [JsonRequired]
         public bool IsActive { get; set; }
     }
 }
